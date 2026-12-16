@@ -27,7 +27,7 @@ class MainWindow(QMainWindow):
         self._current_worker: ScanWorker | None = None
         self._current_config: ScanConfig | None = None
 
-        self.setWindowTitle("Fiso — Pemilah Foto Otomatis (Desktop 0-Token)")
+        self.setWindowTitle("Fiso — Pemilah Foto Otomatis")
         self.resize(1020, 720)
 
         self.stack = QStackedWidget()

@@ -1,4 +1,4 @@
-"""Entry point for Fiso — Pemilah Foto Otomatis (Desktop 0-Token)."""
+"""Entry point for Fiso — Pemilah Foto Otomatis."""
 
 from __future__ import annotations
 
@@ -34,7 +34,6 @@ def get_icon_path() -> Path | None:
 def main() -> int:
     app = QApplication(sys.argv)
     app.setApplicationName("Fiso")
-    app.setApplicationDisplayName("Fiso")
     app.setStyleSheet(DARK_STYLESHEET)
 
     window = MainWindow(app_dir=get_app_dir())

@@ -19,7 +19,7 @@ VSVersionInfo(
           "042104B0",
           [
             StringStruct("CompanyName", "Fiso"),
-            StringStruct("FileDescription", "Fiso — Pemilah Foto Otomatis (Desktop 0-Token)"),
+            StringStruct("FileDescription", "Fiso — Pemilah Foto Otomatis"),
             StringStruct("FileVersion", "1.0.0.0"),
             StringStruct("InternalName", "Fiso"),
             StringStruct("LegalCopyright", "Offline 100% Lokal"),
