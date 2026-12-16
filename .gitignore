@@ -1,0 +1,24 @@
+# Python & virtual environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build & packaging
+build/
+dist/
+*.spec
+
+# Caches, local data & datasets
+.pytest_cache/
+.ruff_cache/
+.thumb_cache/
+dataset/
+data_berlabel/
+models/
+
+# Local evaluation outputs & calibration logs
+*.csv
+!tests/**/*.csv
+.env

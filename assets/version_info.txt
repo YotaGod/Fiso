@@ -1,0 +1,35 @@
+# UTF-8
+#
+# File info versi Windows untuk PyInstaller (--version-file=assets/version_info.txt).
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    filevers=(1, 0, 0, 0),
+    prodvers=(1, 0, 0, 0),
+    mask=0x3F,
+    flags=0x0,
+    OS=0x40004,
+    fileType=0x1,
+    subtype=0x0,
+    date=(0, 0)
+  ),
+  kids=[
+    StringFileInfo(
+      [
+        StringTable(
+          "042104B0",
+          [
+            StringStruct("CompanyName", "Fiso"),
+            StringStruct("FileDescription", "Fiso — Pemilah Foto Otomatis (Desktop 0-Token)"),
+            StringStruct("FileVersion", "1.0.0.0"),
+            StringStruct("InternalName", "Fiso"),
+            StringStruct("LegalCopyright", "Offline 100% Lokal"),
+            StringStruct("OriginalFilename", "Fiso.exe"),
+            StringStruct("ProductName", "Fiso — Pemilah Foto Otomatis"),
+            StringStruct("ProductVersion", "1.0.0.0")
+          ]
+        )
+      ]
+    ),
+    VarFileInfo([VarStruct("Translation", [1057, 1200])])
+  ]
+)

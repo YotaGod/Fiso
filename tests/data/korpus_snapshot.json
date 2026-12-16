@@ -1,0 +1,155 @@
+{
+  "catatan": "Snapshot perilaku saat ini, BUKAN ground truth. Ratio 380 px/280 px memakai sigma_eff (dinormalisasi ke skala 1024 px), jadi img50.jpg 280x175 tercatat 24.48.",
+  "root": "C:/Windows/Web",
+  "preset": "Standar",
+  "files": {
+    "4K/Wallpaper/Windows/img0_1920x1200.jpg": {
+      "ratio": 116.66,
+      "kategori": "Bagus"
+    },
+    "4K/Wallpaper/Windows/img19_1920x1200.jpg": {
+      "ratio": 127.07,
+      "kategori": "Cukup"
+    },
+    "Screen/img100.jpg": {
+      "ratio": 15.6,
+      "kategori": "Cukup"
+    },
+    "Screen/img101.jpg": {
+      "ratio": 14.8,
+      "kategori": "Cukup"
+    },
+    "Screen/img102.jpg": {
+      "ratio": 30.67,
+      "kategori": "Bagus"
+    },
+    "Screen/img103.jpg": {
+      "ratio": 49.11,
+      "kategori": "Cukup"
+    },
+    "Screen/img104.jpg": {
+      "ratio": 17.27,
+      "kategori": "Cukup"
+    },
+    "Screen/img105.jpg": {
+      "ratio": 0.0,
+      "kategori": "Sangat Buram"
+    },
+    "touchkeyboard/TouchKeyboardThemeDark000.jpg": {
+      "ratio": 23.98,
+      "kategori": "Cukup"
+    },
+    "touchkeyboard/TouchKeyboardThemeDark001.jpg": {
+      "ratio": 2.42,
+      "kategori": "Sangat Buram"
+    },
+    "touchkeyboard/TouchKeyboardThemeDark002.jpg": {
+      "ratio": 16.25,
+      "kategori": "Cukup"
+    },
+    "touchkeyboard/TouchKeyboardThemeDark003.jpg": {
+      "ratio": 2.45,
+      "kategori": "Sangat Buram"
+    },
+    "touchkeyboard/TouchKeyboardThemeLight000.jpg": {
+      "ratio": 37.61,
+      "kategori": "Bagus"
+    },
+    "touchkeyboard/TouchKeyboardThemeLight001.jpg": {
+      "ratio": 2.31,
+      "kategori": "Sangat Buram"
+    },
+    "touchkeyboard/TouchKeyboardThemeLight002.jpg": {
+      "ratio": 18.11,
+      "kategori": "Cukup"
+    },
+    "touchkeyboard/TouchKeyboardThemeLight003.jpg": {
+      "ratio": 2.65,
+      "kategori": "Sangat Buram"
+    },
+    "Wallpaper/Lenovo/LenovoWallPaper.jpg": {
+      "ratio": 46.89,
+      "kategori": "Bagus"
+    },
+    "Wallpaper/Spotlight/img14.jpg": {
+      "ratio": 82.39,
+      "kategori": "Bagus"
+    },
+    "Wallpaper/Spotlight/img50.jpg": {
+      "ratio": 24.48,
+      "kategori": "Cukup"
+    },
+    "Wallpaper/ThemeA/img20.jpg": {
+      "ratio": 15.39,
+      "kategori": "Cukup"
+    },
+    "Wallpaper/ThemeA/img21.jpg": {
+      "ratio": 14.8,
+      "kategori": "Cukup"
+    },
+    "Wallpaper/ThemeA/img22.jpg": {
+      "ratio": 12.77,
+      "kategori": "Cukup"
+    },
+    "Wallpaper/ThemeA/img23.jpg": {
+      "ratio": 10.09,
+      "kategori": "Cukup"
+    },
+    "Wallpaper/ThemeB/img24.jpg": {
+      "ratio": 129.96,
+      "kategori": "Cukup"
+    },
+    "Wallpaper/ThemeB/img25.jpg": {
+      "ratio": 139.31,
+      "kategori": "Cukup"
+    },
+    "Wallpaper/ThemeB/img26.jpg": {
+      "ratio": 72.59,
+      "kategori": "Cukup"
+    },
+    "Wallpaper/ThemeB/img27.jpg": {
+      "ratio": 77.08,
+      "kategori": "Bagus"
+    },
+    "Wallpaper/ThemeC/img28.jpg": {
+      "ratio": 81.74,
+      "kategori": "Bagus"
+    },
+    "Wallpaper/ThemeC/img29.jpg": {
+      "ratio": 175.47,
+      "kategori": "Bagus"
+    },
+    "Wallpaper/ThemeC/img30.jpg": {
+      "ratio": 54.16,
+      "kategori": "Bagus"
+    },
+    "Wallpaper/ThemeC/img31.jpg": {
+      "ratio": 73.4,
+      "kategori": "Bagus"
+    },
+    "Wallpaper/ThemeD/img32.jpg": {
+      "ratio": 51.59,
+      "kategori": "Bagus"
+    },
+    "Wallpaper/ThemeD/img33.jpg": {
+      "ratio": 12.93,
+      "kategori": "Cukup"
+    },
+    "Wallpaper/ThemeD/img34.jpg": {
+      "ratio": 32.89,
+      "kategori": "Cukup"
+    },
+    "Wallpaper/ThemeD/img35.jpg": {
+      "ratio": 26.61,
+      "kategori": "Cukup"
+    },
+    "Wallpaper/Windows/img0.jpg": {
+      "ratio": 82.39,
+      "kategori": "Bagus"
+    },
+    "Wallpaper/Windows/img19.jpg": {
+      "ratio": 91.38,
+      "kategori": "Cukup"
+    }
+  }
+}
